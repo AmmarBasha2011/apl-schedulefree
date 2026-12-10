@@ -3,7 +3,7 @@
  "package": "schedulefree",
  "version": "1.0.0",
  "title": "مكتبة schedulefree للغة APL",
- "description": "مكتبة schedulefree للغة APL. كلمات عربية للغة APL تلف حزمة schedulefree.",
+ "description": "تدريب بلا جدولة معدّل تعلّم بأسماء عربية: المحسّنات والتقييم.",
  "entry": "schedulefree_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
